@@ -1,0 +1,18 @@
+h1{
+    text-align: center;
+    background-color: hsla(314, 79%, 63%, 0.646);
+}
+#main{
+    text-align: center;
+
+}
+#submit{
+    padding: 10px 25px;
+    background-color: rgba(115, 4, 115, 0.893);
+    border-color: antiquewhite;
+    border-radius: 8px;
+    color:aliceblue
+}
+body{
+    background-color: blanchedalmond;
+}
